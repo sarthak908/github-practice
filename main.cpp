@@ -2,6 +2,6 @@
 using namespace std;
 int main(int argc, char const *argv[])
 {
-    /* code */
+    printf("lets start the github");
     return 0;
 }
